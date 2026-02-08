@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Geologica", sans-serif;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+#main{
+    display: flex; 
+    color: #2C3E50;
+    height: 1220px;
+}
+
+#register{
+    margin: 80px 120px;
+    width: 400px;
+}
+
+#reg{
+    padding-bottom: 40px;
+    font-weight: 150;
+}
+
+#reg>h2{
+    font-weight: 170;
+    font-size: xx-large;
+}
+
+u{
+    color: black;
+    font-weight: 600;
+}
+a{
+    color: black;
+}
+
+#field>p{
+    font-weight: 200;
+    font-size: small;
+}
+
+label{
+    font-size: 14px;
+    font-weight: 250;
+}
+
+input{
+    height: 50px;
+    width: 380px;
+    margin-bottom: 30px;
+    border: 2px solid #2C3E50;
+}
+
+.fa-eye{
+    position: absolute;
+    left: 450px;
+    top: 605px;
+}
+
+.fa-eye:hover, .fa-circle-info:hover{
+    border: 2.5px solid #2C3E50;
+    padding: 3px;
+    width: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button{
+    height: 50px;
+    width: 380px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border: none;
+    font-weight: 500;
+    background-color: #BBBBBB;
+    font-size: large;
+    padding: 10px 0px;
+}
+
+#notice{
+    width: 380px;
+    border-top: 2px solid #F6F6F6;
+    border-bottom: 2px solid #F6F6F6;
+    padding-bottom: 30px; 
+    line-height: 2.5;
+}
+
+#register>p, #notice>p{
+    margin-top: 20px;
+    text-decoration: underline;
+    font-weight: 200;
+}
+
+#register>p{
+    margin-bottom: 30px;
+}
+
+u:hover, #notice>p:hover, #register>p:hover {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+img{
+    height: 729px;
+    position: fixed;
+    width: 900px;
+}

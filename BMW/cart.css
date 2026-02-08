@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Geologica", sans-serif;
+}
+
+.logo{
+    position: absolute;
+    top: 10px;
+    left: 80px;
+    height: 60px;
+    width: 60px;
+    cursor: pointer;
+    border-radius: 50%;
+    
+}
+
+nav{
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+    position: absolute;
+    top: 20px;
+    
+}
+
+
+nav #nav-left ul{
+    display: flex;
+    z-index: 1;
+    justify-content: space-between;
+    gap: 40px;
+    list-style-type: none;
+    color: gray;
+    position: absolute;
+    left: 180px;
+    top: 30px;
+    width: 500px;
+    cursor: pointer;
+    font-weight: 500;
+    
+}
+
+nav>#nav-right>ul{
+    display: flex;
+    z-index: 1;
+    position: absolute;
+    top: 30px;
+    justify-content: space-between;
+    gap: 30px;
+    list-style-type: none;
+    color: gray;
+    left: 1300px;
+    cursor: pointer;
+    font-weight: bolder;
+    
+}
+
+.fa-heart{
+    text-decoration: none;
+    color: gray;
+}
+
+.fa-heart:hover{
+    text-decoration: none;
+    color: #1C69D4;
+}  
+
+#nav-left>ul>li, #nav-right>ul>li{
+    height: 46px;
+}
+
+#nav-left>ul>li:hover, #nav-right>ul>li:hover {
+    border-bottom: 3px solid #1C69D4;
+    color: #1C69D4;
+}
+
+#contact{
+    position: absolute;
+    top: 600px;
+    left: 1400px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 20px;
+    position: fixed;
+    box-shadow: 3px 3px 3px gray;
+
+}
+
+#log{
+    background-color: #DDE8F9;
+    margin: 100px 100px 30px 100px;
+    font-weight: 200;
+    padding: 20px 40px;
+    border-top: 1px solid rgb(30,30,30);
+    color: #262626;
+}
+
+#log>span,#log>a>button{
+    position: relative;
+    top: -15px;
+    left: 10px;
+}
+
+#log>a>button{
+    margin-left: 80px;
+    background-color: #DDE8F9;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    border: 1px solid black;
+}
+
+#log>a>button:hover{
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.back{
+    margin-left: 100px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    font-size: medium;
+    color: #262626;
+}
+
+.back:hover{
+    cursor: pointer;
+    color: #1C69D4;
+}
+
+.title{
+    margin-left: 100px;
+    font-weight: 150;
+    font-size: 45px;
+    color: #262626;
+}
+
+#basket{
+    margin: 40px 500px 100px 500px;
+    justify-items: center;
+    color: #262626;
+}
+
+#basket>img{
+    position: relative;
+    left: 180px;
+}
+
+#basket>h2{
+    text-align: center;
+    font-weight: 200;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+#basket>p{
+    text-align: center;
+    font-weight: 200;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+#basket>button{
+    position: relative;
+    left: 150px;
+    padding: 15px 30px;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #262626;
+    border: 1px solid black;
+    margin-top: 30px;
+    font-size: medium;
+}
+
+.pay>img{
+    height: 50px;
+    width: 100px;
+    padding-left: 20px;
+}
+
+.pay{
+    position: absolute;
+    left: 1000px;
+    top: 750px;
+}
+
+#signup>div>img{
+    height: 100px;
+}
+
+#signup{
+    display: flex;
+    background-color: #F6F6F6;
+    padding-left: 100px;
+    border-bottom: 1px solid rgb(201, 201, 201);
+}
+
+#span{
+    padding-top: 40px;
+    color: rgb(30, 30, 30);
+    font-weight: 200;
+}
+
+.right{
+    padding-left: 600px;
+    font-weight: 550;
+    
+}
+
+.right>a{
+    text-decoration: none;
+    color: rgb(30, 30, 30);
+
+}
+.right:hover{
+    cursor: pointer;
+    color: #1C69D4;
+}
+
+#list{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #F6F6F6;
+    padding-top: 20px;
+}
+
+#box1>h2, #box2>h2, #box3>h2{
+    padding-bottom: 30px;
+    font-weight: 300;
+    color: rgb(60, 60, 60);
+}
+
+.two{
+    padding-top: 50px;
+}
+
+ul{
+    list-style-type: none;
+}
+
+#box1>ul>li, #box2>ul>li, #box3>ul>li{
+    padding-bottom: 15px;
+    color: rgb(64, 64, 64);
+    font-weight: 200;
+    cursor: pointer;
+}
+
+#box1>ul>li:hover, #box2>ul>li:hover, #box3>ul>li:hover{
+    color: #1C69D4;
+}
+
+#icons{
+    background-color: #F6F6F6;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    padding-left: 1200px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid rgb(201, 201, 201);
+}
+
+#icons>i{
+    cursor: pointer;
+}
+
+#copy{
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    background-color: #F6F6F6;
+    padding-left: 80px;
+    font-weight: 150;
+    margin-bottom: 20px;
+}
+
+#copy>span:hover{
+    cursor: pointer;
+    color: #1C69D4;
+}

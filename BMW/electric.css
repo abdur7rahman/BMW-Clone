@@ -1,0 +1,481 @@
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Geologica", sans-serif;
+}
+
+#car>img{
+    height: 650px;
+    width: 1535px;
+    z-index: 2;
+}
+
+
+.logo{
+    position: absolute;
+    top: 7px;
+    left: 80px;
+    height: 60px;
+    width: 60px;
+    cursor: pointer;
+    border-radius: 50%;
+    
+}
+
+nav{
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+    position: absolute;
+    top: 20px;
+    
+}
+
+
+nav #nav-left ul{
+    display: flex;
+    z-index: 1;
+    justify-content: space-between;
+    gap: 40px;
+    list-style-type: none;
+    color: white;
+    position: absolute;
+    left: 180px;
+    top: 30px;
+    width: 500px;
+    cursor: pointer;
+    font-weight: 500;
+    
+}
+
+nav>#nav-right>ul{
+    display: flex;
+    z-index: 1;
+    position: absolute;
+    top: 30px;
+    justify-content: space-between;
+    gap: 30px;
+    list-style-type: none;
+    color: white;
+    left: 1300px;
+    cursor: pointer;
+    font-weight: bolder;
+    
+}
+
+.fa-heart, .fa-cart-shopping{
+    text-decoration: none;
+    color: white;
+}
+
+#nav-left>ul>li, #nav-right>ul>li{
+    height: 46px;
+}
+#nav-left>ul>li:hover, #nav-right>ul>li:hover{
+    border-bottom: 4px solid #1C69D4;
+}
+
+#nav{
+    width: 1520px;
+    height: 95px;
+    border-bottom: 1px solid white;
+    position: absolute;
+    top: 20px; 
+     
+}
+
+.img-txt{
+    position: absolute;
+    top: 330px;
+    left: 90px;
+    color: rgb(255, 255, 255);
+    font-weight: 200;
+    font-size: 45px;
+}
+
+.book{
+    position: absolute;
+    top: 400px;
+    left: 90px;
+    background-color: rgb(87, 87, 244);
+    color: white;
+    padding: 20px;
+    font-weight: 600;
+    font-size: medium;
+    border-radius: 5px;
+    border: none;
+}
+
+.book:hover{
+    background-color: darkblue;
+}
+
+#contact{
+    position: absolute;
+    top: 600px;
+    left: 1400px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 20px;
+    position: fixed;
+    z-index: 1;
+    box-shadow: 3px 3px 3px gray;
+
+}
+
+#info{
+    margin: 35px 100px;
+    text-align: center;
+    font-weight: 250;
+    font-size: 17px;
+}
+
+#info>h2{
+    font-weight: 200;
+    font-size: 35px;
+    padding-bottom: 10px;
+}
+
+#info>h4{
+    font-weight: 200;
+    font-size: 25px;
+    padding-bottom: 12px;
+}
+
+#vid{
+    margin: 40px 70px;
+    text-align: center;
+}
+
+#vid>h2, .born{
+    font-weight: 200;
+    font-size: 35px;
+    padding-bottom: 50px;
+    padding-top: 80px;
+    text-align: center;
+}
+
+.image{
+    display: flex;
+    margin: 30px 70px;
+}
+
+.img>img{
+    width: 750px;
+    margin: 0px 50px ;
+}
+
+.txt{
+    margin: 0px 50px 0px 50px;
+    padding-left: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 200;
+    font-size: large;
+}
+
+.txt>h2{
+    font-weight: 250;
+    padding-bottom: 20px;
+}
+
+.txt>h4{
+    font-weight: 450;
+    padding-top: 20px;
+}
+
+.txt>h4:hover{
+    color: rgb(0, 112, 198);
+}
+
+#car3{
+    background-color: #F6F6F6;
+    padding-bottom: 150px;
+    margin-bottom: 300px;
+}
+
+#car3>h2{
+    text-align: center;
+    padding-top: 50px;
+    font-weight: 200;
+    font-size: 32px;
+}
+
+#car3>img{
+    width: 1518px;
+}
+
+#car-info{
+    display: flex;
+    gap: 50px;
+    margin: 20px 100px;
+}
+
+#car-info h2{
+    font-weight: 150;
+    border-bottom: 1px solid gray;
+    font-size: 35px;
+    padding-bottom: 20px;
+}
+
+#car-info li{
+    /* line-height: 2; */
+    list-style: none;
+    padding-bottom: 15px;
+    font-weight: 200;
+    font-size: larger;
+}
+
+#car-info ul{
+    padding: 30px 0px;
+    border-bottom: 1px solid gray;
+}
+
+#agree{
+    margin: 50px 100px;
+    background: linear-gradient(to right, rgb(13, 13, 134),rgb(126, 3, 126));
+    color: white;
+    padding: 40px;
+}
+
+#agree h2{
+    font-weight: 150;
+    font-size: xx-large;
+    padding-bottom: 20px;
+}
+
+#agree p{
+    font-weight: 150;
+    font-size: large;
+    padding-bottom: 20px;
+}
+
+#agree button{
+    margin-right: 30px;
+    padding: 15px 100px;
+    color: white;
+    border-radius: 5px;
+}
+
+#d{
+    background-color: transparent;
+    border: 1px solid white;
+}
+
+#a{
+    background-color: rgb(46, 46, 223);
+    border: none;
+}
+
+#d:hover{
+    cursor: pointer;
+    border: 1px solid blue;
+}
+
+#a:hover{
+    background-color: rgb(70, 70, 224);
+    cursor: pointer;
+    border: 0.5px solid blue;
+}
+
+#bmw360>h2{
+    text-align: center;
+    padding-bottom: 20px;
+    font-weight: 200;
+    font-size: 32px;
+}
+
+#bmw360>p{
+    text-align: center;
+    font-weight: 200;
+    font-size: larger;
+    padding-bottom: 40px;
+}
+
+#test-cars{
+    display: flex;
+    gap: 50px;
+    margin: 30px 100px;
+    z-index: 2;
+    overflow: hidden;
+}
+.multi-car>img{
+    height: 250px;
+    width: 400px;
+}
+
+.multi-car h2{
+    font-weight: 200;
+    font-size: 27px;
+    padding-bottom: 15px;
+}
+
+.multi-car ul{
+    font-weight: 200;
+    padding-left: 30px;
+    font-size: large;
+    line-height: 1.5;
+}
+
+.multi-car p{
+    padding-top: 20px;
+    font-size: medium;
+    color: rgb(38,38,38);
+    font-weight: 500;
+}
+
+.multi-car p:hover{
+    color: #1C69D4;
+    cursor: pointer;
+}
+
+#faq{
+    margin: 100px 400px;
+    text-align: center;
+    color: rgb(38,38,38);
+}
+
+#faq h1{
+    font-weight: 100;
+    font-size: 35px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid rgb(211, 211, 211);
+}
+
+#faq details{
+    font-weight: 150;
+    text-align: left;
+    font-size: 25px;
+    padding: 20px 0px;
+    border-bottom: 1px solid rgb(211, 211, 211);
+}
+
+#faq p{
+    font-size: 20px;
+    padding: 30px 0px;
+}
+
+#faq summary:hover{
+    cursor: pointer;
+    color: #1C69D4;
+}
+
+#emisson{
+    margin: 40px 100px;
+}
+
+#emisson>h3{
+    font-weight: 200;
+    font-size: 27px;
+    padding-bottom: 40px;
+}
+
+#small{
+    font-size: 12px;
+    font-style: oblique;
+    color: gray;
+}
+
+#small>ul{
+    list-style-type: disc;
+    padding-left: 15px;    
+}
+
+#signup>div>img{
+    height: 100px;
+}
+
+#signup{
+    display: flex;
+    background-color: #F6F6F6;
+    padding-left: 100px;
+    border-bottom: 1px solid rgb(201, 201, 201);
+}
+
+#span{
+    padding-top: 40px;
+    color: rgb(30, 30, 30);
+    font-weight: 200;
+}
+
+.right{
+    padding-left: 600px;
+    font-weight: 550;
+    cursor: pointer;
+    
+}
+
+.right>a{
+    text-decoration: none;
+    color: rgb(30, 30, 30);
+
+}
+.right:hover{
+    color: #1C69D4;
+}
+
+#list{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #F6F6F6;
+    padding-top: 20px;
+}
+
+#box1>h2, #box2>h2, #box3>h2{
+    padding-bottom: 30px;
+    font-weight: 300;
+    color: rgb(60, 60, 60);
+}
+
+.two{
+    padding-top: 50px;
+}
+
+ul{
+    list-style-type: none;
+}
+
+#box1>ul>li, #box2>ul>li, #box3>ul>li{
+    padding-bottom: 15px;
+    color: rgb(64, 64, 64);
+    font-weight: 200;
+    cursor: pointer;
+}
+
+#box1>ul>li:hover, #box2>ul>li:hover, #box3>ul>li:hover{
+    color: #1C69D4;
+}
+
+#icons{
+    background-color: #F6F6F6;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    padding-left: 1200px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid rgb(201, 201, 201);
+}
+
+#icons>i{
+    cursor: pointer;
+}
+
+#copy{
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    background-color: #F6F6F6;
+    padding-left: 80px;
+    font-weight: 150;
+    margin-bottom: 20px;
+}
+
+#copy>span:hover{
+    cursor: pointer;
+    color: #1C69D4;
+}
+

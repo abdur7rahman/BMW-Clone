@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Geologica", sans-serif;
+}
+
+#main{
+    display: flex; 
+    color: #2C3E50;
+}
+
+#login{
+    margin: 80px 120px;
+}
+
+#log{
+    padding-bottom: 40px;
+    font-weight: 150;
+}
+
+#log>h2{
+    font-weight: 170;
+    font-size: xx-large;
+}
+u{
+    color: black;
+    font-weight: 600;
+}
+
+a{
+    color: black;
+}
+
+u:hover, #notice>p:hover, #login>p:hover {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+p,label{
+    font-weight: 170;
+}
+
+label{
+    font-size: 14px;
+    font-weight: 250;
+}
+
+input{
+    height: 50px;
+    width: 380px;
+    margin-bottom: 30px;
+    border: 2px solid #2C3E50;
+}
+
+button{
+    height: 50px;
+    width: 380px;
+    margin-bottom: 65px;
+    border: none;
+    font-weight: 500;
+    background-color: #BBBBBB;
+    font-size: large;
+    padding: 10px 0px;
+}
+
+#notice{
+    width: 380px;
+    border-top: 2px solid #F6F6F6;
+    border-bottom: 2px solid #F6F6F6;
+    padding-bottom: 30px; 
+    line-height: 2.5;
+
+}
+
+#login>p, #notice>p{
+    margin-top: 20px;
+    text-decoration: underline;
+}
+

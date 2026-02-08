@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Geologica", sans-serif;
+}
+
+#img>img{
+    width: 1535px;
+    height: 550px;
+    z-index: 2;
+}
+
+#img>p{
+    position: absolute;
+    top: 350px;
+    color: white;
+    margin: 0px 100px;
+    font-weight: 100;
+    font-size: 50px;
+}
+
+.logo{
+    position: absolute;
+    top: 50px;
+    left: 110px;
+    height: 55px;
+    width: 55px;
+    cursor: pointer;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+
+#qr{
+    display: flex;
+    margin: 30px 120px 60px 120px;
+    padding: 40px;
+    border: 0.5px solid black;
+}
+
+.con{
+    padding: 0px 40px;
+    font-weight: 150;
+    font-size: large;
+}
+
+.con>p{
+    padding-bottom: 15px;
+}
+
+footer{
+    margin: 10px 120px 50px 120px;
+    font-weight: 100;
+}
+
+footer>div{
+    position: relative;
+    text-align: right;
+    bottom: -17px;
+    font-weight: 400;
+    color: blue;
+}
+
+footer>div:hover{
+    cursor: pointer;
+    color: rgb(106, 106, 255);
+}
+
